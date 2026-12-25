@@ -1095,8 +1095,15 @@ h2{color:#2c414b}.page-head{margin:0 0 27px}.page-head h1{font-size:clamp(31px,3
   </main>
 </div>
 <div class="help-backdrop hidden" id="helpDialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
-  <div class="help-sheet"><button class="help-close" id="helpClose" aria-label="Hilfe schließen">×</button><h2 id="helpTitle">Hilfe</h2><div class="help-list"><div><span class="help-symbol">1</span><section><strong>Spiel aussuchen</strong><p>Tippe auf ein Spiel. Dann geht es sofort los.</p></section></div><div><span class="help-symbol">2</span><section><strong>Kurz lesen</strong><p>Oben steht in einem Satz, was zu tun ist.</p></section></div><div><span class="help-symbol">3</span><section><strong>Zurück</strong><p>Mit „Zurück“ oben links kommst du wieder zu den Spielen.</p></section></div></div>
-    <div class="help-footer"><button class="primary-btn" id="helpDone">Alles klar</button><button class="secondary-btn" id="helpTour">Kurze Tour ansehen</button></div>
+  <div class="help-sheet"><button class="help-close" id="helpClose" aria-label="Hilfe schließen">×</button><p class="eyebrow">KURZE ORIENTIERUNG</p><h2 id="helpTitle">Willkommen bei Gehirntraining Karin</h2><p class="help-intro">Hier findest du alles, was du brauchst – ganz in deinem Tempo.</p>
+    <div class="help-list">
+      <div><span class="help-symbol">⌂</span><section><strong>Übersicht</strong><p>Dein Tagesziel, deine Punkte und ein schneller Einstieg in deine Rätsel.</p></section></div>
+      <div><span class="help-symbol">▦</span><section><strong>Spiele</strong><p>Alle Denkaufgaben: Wortkreis, Wortsuche, Memory, Wortpaare und Sudoku.</p></section></div>
+      <div><span class="help-symbol">◇</span><section><strong>Minispiele</strong><p>Kleine kreative Pausen wie Blasen-Arcade, Gartenwelt und Farbstudio.</p></section></div>
+      <div><span class="help-symbol">▥</span><section><strong>Fortschritt</strong><p>Hier siehst du abgeschlossene Rätsel, Punkte und deine letzten Aktivitäten.</p></section></div>
+      <div><span class="help-symbol">◉</span><section><strong>Profil</strong><p>Hier änderst du deinen Namen, dein Tagesziel und dein Profilbild.</p></section></div>
+    </div>
+    <div class="help-footer"><button class="secondary-btn" id="helpDone">Alles klar</button><button class="primary-btn" id="helpTour">Website Schritt für Schritt zeigen</button></div>
   </div>
 </div>
 <div class="tour-toast hidden" id="tourToast" role="status" aria-live="polite"><div class="tour-progress-track"><span id="tourProgressFill"></span></div><div class="tour-copy"><span class="tour-count" id="tourCount">1 / 14</span><strong id="tourHeading">Willkommen</strong><p id="tourDescription"></p></div><div class="tour-controls"><button class="secondary-btn" id="tourExit">Tour beenden</button><div class="tour-step-controls"><button class="secondary-btn" id="tourPrev" disabled>Zurück</button><button class="primary-btn" id="tourNext">Weiter</button></div></div></div>
@@ -1342,9 +1349,13 @@ function closeHelp(){helpDialog.classList.add('hidden');$('#helpOpen').focus();}
 $('#helpOpen').addEventListener('click',openHelp);$('#helpClose').addEventListener('click',closeHelp);$('#helpDone').addEventListener('click',closeHelp);
 helpDialog.addEventListener('click',e=>{if(e.target===helpDialog)closeHelp();});
 const tourSteps=[
- {view:'home',target:'#homeGames',title:'1 · Deine Spiele',text:'Hier sind alle Spiele. Tippe einfach auf ein Spiel, dann geht es sofort los.'},
- {view:'home',target:'#helpOpen',title:'2 · Hilfe',text:'Wenn du nicht weiterweißt: Tippe oben auf „Hilfe“. Dort kannst du diese Tour jederzeit wiederholen.'},
- {view:'home',target:'#homeGames',title:'3 · Fertig',text:'Im Spiel steht oben links „Zurück“. Damit kommst du immer wieder hierher. Viel Freude!'}
+ {view:'home',target:'.topbar',title:'1 · Oben',text:'Hier findest du die Hilfe und deine Münzen. Die Hilfe ist immer erreichbar.'},
+ {view:'home',target:'.sidebar .nav',title:'2 · Das Menü',text:'Damit wechselst du zwischen den Bereichen: Übersicht, Spiele, Minispiele, Fortschritt und Profil. Auf dem Handy steht es unten am Bildschirm.'},
+ {view:'home',target:'#homeGames',title:'3 · Deine Spiele',text:'Tippe auf ein Spiel, dann geht es sofort los. Im Spiel kommst du mit „Zurück“ wieder hierher.'},
+ {view:'home',target:'#homeView .overview-grid',title:'4 · Tagesziel',text:'Der Ring zeigt, wie viele Rätsel du heute schon gelöst hast.'},
+ {view:'shop',target:'#shopGrid',title:'5 · Minispiele',text:'Für gelöste Rätsel bekommst du Münzen. Damit schaltest du hier kleine Zusatzspiele frei.'},
+ {view:'progress',target:'#progressView .overview-grid',title:'6 · Fortschritt',text:'Hier siehst du, wie viel du schon geschafft hast.'},
+ {view:'profile',target:'#profileView .profile-form',title:'7 · Profil',text:'Hier änderst du deinen Namen, dein Bild und dein Tagesziel.'}
 ];let tourIndex=0,tourTimer=null,tourToken=0;
 function clearTourHighlight(){$$('.tour-highlight').forEach(el=>el.classList.remove('tour-highlight'));}
 function showTourStep(){
@@ -1445,7 +1456,7 @@ function eventsForYear(year,region='de'){
   add(dateOffset(firstAdvent,14),'3. Advent','Die Weihnachtszeit rückt näher.','candle','advent-3','Brauchtum','Einen schönen dritten Advent!',['candle','star','tree']);
   add(dateOffset(firstAdvent,21),'4. Advent','Der vierte Advent ist da.','candle','advent-4','Brauchtum','Einen schönen vierten Advent!',['candle','tree','sparkle']);
   fixed(10,3,'Tag der Deutschen Einheit','Ein bundesweiter Feiertag im Herbst.','flag','german-unity','Bundesweit','Einen schönen Feiertag!',['flag','star','sparkle']);
-  fixed(12,25,'Oma Karins Geburtstag · 1. Weihnachtstag','Heute hat Oma Karin Geburtstag – und zugleich ist der erste Weihnachtstag.','gift','birthday','Persönlicher Tag · Feiertag','Alles Gute zum Geburtstag, liebe Oma Karin!',['gift','flower','sparkle']);
+  fixed(12,25,'Omas Geburtstag · 1. Weihnachtstag','Heute feiern wir dich, liebe Oma – und es ist auch noch Weihnachten! Wir wünschen dir einen wunderschönen Tag voller Freude, Gesundheit und Glück.','gift','birthday','Persönlicher Tag · Feiertag','Alles Liebe zum Geburtstag, liebe Oma!',['gift','flower','sparkle']);
   fixed(12,26,'2. Weihnachtstag','Frohe Weihnachtszeit – genieße die ruhigen Tage.','tree','christmas-season','Gesetzlicher Feiertag','Frohe Weihnachtszeit!',['tree','snowflake','sparkle']);
  }else{
   // Spain: public holidays for Comunitat Valenciana, based on the recurring calendar pattern.
@@ -1461,7 +1472,7 @@ function eventsForYear(year,region='de'){
   fixed(11,1,'Todos los Santos · Allerheiligen','Gesetzlicher Feiertag in Spanien.','candle','all-saints','Landesweit','Einen ruhigen Feiertag.',['candle','leaf','sparkle']);
   fixed(12,6,'Día de la Constitución','Spanischer Verfassungstag.','book','constitution-day','Landesweit','Einen schönen Feiertag!',['book','star','sparkle']);
   fixed(12,8,'Inmaculada Concepción','Gesetzlicher Feiertag in Spanien.','flower','immaculate-conception','Landesweit','Einen schönen Feiertag!',['flower','sparkle','snowflake']);
-  fixed(12,25,'Oma Karins Geburtstag · Navidad','Oma Karins Geburtstag und Weihnachten.','gift','birthday','Persönlicher Tag · Feiertag','Alles Gute zum Geburtstag, liebe Oma Karin!',['gift','flower','sparkle']);
+  fixed(12,25,'Omas Geburtstag · Navidad','Heute feiern wir dich, liebe Oma – und es ist auch noch Weihnachten! Wir wünschen dir einen wunderschönen Tag voller Freude, Gesundheit und Glück.','gift','birthday','Persönlicher Tag · Feiertag','Alles Liebe zum Geburtstag, liebe Oma!',['gift','flower','sparkle']);
   fixed(12,26,'Frohe Weihnachtszeit','Ein gemütlicher Tag in der Weihnachtszeit.','tree','christmas-season','Weihnachtszeit','Frohe Weihnachtszeit!',['tree','snowflake','sparkle']);
  }
  // Seasonal and year-end observances common to both calendars.
@@ -1507,7 +1518,7 @@ function seasonInfoForDate(date=new Date()){
  }
  // Keep the requested birthday and Christmas period distinct from one another.
  if(month===12&&day>=26&&day<=30)return{season,kind:'christmas-season',tag:'WINTER · ZWISCHEN DEN JAHREN',greeting:'Frohe Weihnachtszeit',message:'Genieße die ruhigen Tage zwischen Weihnachten und dem Jahreswechsel.',icons:['tree','snowflake','sparkle']};
- if(month===12&&day===25)return{season,kind:'birthday',tag:'WINTER · OMA KARINS GEBURTSTAG',greeting:'Alles Gute zum Geburtstag, liebe Oma Karin!',message:'Liebe Oma Karin, heute ist dein Tag. Wir wünschen dir Freude, Glück und viele schöne Momente!',icons:['gift','flower','sparkle']};
+ if(month===12&&day===25)return{season,kind:'birthday',tag:'DEIN GEBURTSTAG',greeting:'Alles Liebe zum Geburtstag, liebe Oma!',message:'Dieses Spiel haben wir von Herzen für dich gemacht. Wir wünschen dir einen wunderschönen Tag voller Freude, Gesundheit und Glück – und viel Spaß beim Knobeln!',icons:['gift','flower','sparkle']};
  return {season,kind:'season',...defaults[season]};
 }
 let eventTimelineExpanded=false;
@@ -1986,53 +1997,37 @@ body.game-session .game-panel:has(.blockblast-wrap) .game-instruction{display:bl
 .tour-toast p,.help-card p,.help-card li{color:#33423b!important;font-size:14px!important}
 </style>
 <style id="granny-mode">
-/* ===== EINFACH-MODUS: nur das Nötigste ===== */
-.sidebar,.crumb,#topStreakShortcut,#profileShortcut,.welcome-guide,.event-hub,.streak-card,.learning-path,.hero .lead,.hero .eyebrow,.hero .mascot-card,.section-head,.overview-grid,
-#gamesView .game-discovery,.game-meta,.game-progress,.game-kicker,.coach-line,.small-note,.meta,.board-label,.fineprint,.welcome-dedication,.goal-step,.optional-settings,.welcome-mark,#onboarding .eyebrow,
-.word-board,.season-art,.season-tag,.result-mark,.result-card .eyebrow,#resultText,#resultScore,#resultReward,.result-stats,#streakCelebration{display:none!important}
-body:not([data-event="birthday"]) #seasonBanner{display:none!important}
-.app{display:block!important}.main{margin:0 auto!important;max-width:720px!important;padding:14px 14px 40px!important;width:100%}
-.topbar{display:flex!important;justify-content:flex-end!important;margin-bottom:10px!important}
-.help-trigger{font-size:18px!important;padding:12px 20px!important;font-weight:800!important;background:#fff!important;border:2px solid #7fb391!important;color:#1d5a37!important;border-radius:16px!important;min-height:52px}
-.help-trigger span{width:24px!important;height:24px!important;font-size:15px!important}
-.hero{padding:6px 4px 14px!important;background:none!important;border:0!important;box-shadow:none!important}
-.hero h1{font-size:clamp(28px,7vw,40px)!important;line-height:1.15!important;margin:0!important}
-#seasonBanner{min-height:0!important;margin:0 0 14px!important;padding:16px 18px!important}
-#seasonBanner h2{font-size:clamp(20px,5.5vw,28px)!important}
-#seasonBanner p{font-size:16px!important}
-.game-grid{display:grid!important;grid-template-columns:1fr!important;gap:12px!important}
-.exercise{padding:18px!important;min-height:88px;border:2px solid #cfdcd3!important;border-radius:20px!important;background:#fff!important}
-.exercise h3{font-size:22px!important;margin:0 0 3px!important}
-.exercise p{font-size:16px!important;color:#33423b!important;margin:0!important;line-height:1.4!important}
-.exercise .arrow{display:none!important}
-.exercise-icon{width:56px!important;height:56px!important}
-.game-top{margin-bottom:10px!important}
-.back-btn{font-size:18px!important;padding:12px 20px!important;min-height:52px;font-weight:800!important;border:2px solid #7fb391!important}
-.game-panel h2{font-size:clamp(24px,6.5vw,32px)!important;margin:4px 0 8px!important}
-.game-instruction{font-size:19px!important;line-height:1.45!important;color:#26332d!important;font-weight:600;margin:0 0 14px!important}
+/* ===== AUFGERÄUMT: nur Überflüssiges weg ===== */
+.event-hub,.learning-path,.hero .lead,.hero .eyebrow,.hero .mascot-card,.section-head,.streak-card,.welcome-guide,
+#gamesView .game-discovery,.game-kicker,.coach-line,.small-note,.meta,.fineprint,.welcome-dedication,.game-progress,#liveTimer,
+.wheel-center,.season-art,.season-tag,.result-card .eyebrow,#resultText,.game-actions>span{display:none!important}
+/* Geburtstagsgruß nur am Geburtstag und nur auf der Startseite */
+#seasonBanner{display:none!important}
+body[data-event="birthday"] .main:has(#homeView.active) #seasonBanner{display:flex!important}
+#seasonBanner{min-height:0!important;padding:18px 20px!important}
+#seasonBanner h2{font-size:clamp(22px,5.5vw,30px)!important}
+#seasonBanner p{font-size:16px!important;line-height:1.5!important;max-width:none!important;color:#4a3a2c!important}
+.hero{background:none!important;border:0!important;box-shadow:none!important;padding:4px 2px 12px!important}
+.hero h1{font-size:clamp(26px,6vw,38px)!important;line-height:1.15!important;margin:0!important}
+/* Hilfe-Knopf deutlich */
+.help-trigger{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:8px!important;width:auto!important;height:auto!important;min-height:48px;padding:10px 16px!important;font-size:16px!important;font-weight:800!important;white-space:nowrap;background:#fff!important;border:2px solid #7fb391!important;color:#1d5a37!important;border-radius:14px!important}
+.help-trigger span{width:22px!important;height:22px!important;font-size:14px!important}
+/* Lesbar und groß genug */
+.exercise{border:2px solid #cfdcd3!important;border-radius:20px!important;background:#fff!important;padding:16px!important}
+.exercise h3{font-size:20px!important}
+.exercise p{font-size:15px!important;color:#33423b!important;line-height:1.4!important}
+.back-btn{font-size:17px!important;min-height:48px;font-weight:800!important;border:2px solid #7fb391!important}
+.game-panel h2{font-size:clamp(24px,6vw,30px)!important}
+.game-instruction{font-size:18px!important;line-height:1.45!important;color:#26332d!important;font-weight:600;margin:0 0 14px!important}
 .howto{display:none!important}
-.tool-btn,.primary-btn,.secondary-btn{font-size:17px!important;min-height:52px!important;padding:12px 18px!important;font-weight:800!important}
+.tool-btn,.primary-btn,.secondary-btn{font-size:16px!important;min-height:48px!important;font-weight:800!important}
 #submitWord{background:linear-gradient(135deg,#5d9a78,#3f7a5a)!important;color:#fff!important;border-color:transparent!important}
 .game-actions{justify-content:center!important;gap:10px!important;flex-wrap:wrap!important}
-.found-bar{display:flex!important;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 12px}
 .found-chip{padding:7px 12px!important;font-size:16px!important}
-.word-layout{display:block!important}
 .feedback{font-size:16px!important;line-height:1.4!important;padding:12px 14px!important}
-.number-btn{min-height:46px!important}
-.result-card{padding:28px 20px!important;text-align:center}
-#resultTitle{font-size:clamp(28px,8vw,38px)!important}
+.result-card{text-align:center}
 .result-actions{display:grid!important;gap:12px!important;margin-top:18px!important}
-.welcome-card h1{font-size:clamp(28px,8vw,38px)!important}
-.welcome-card .field-label{font-size:18px!important}
-.welcome-card .profile-input{font-size:20px!important;min-height:56px}
-.welcome-card #createProfile{font-size:20px!important;min-height:60px!important}
-.coin-chip{display:none!important}
-.top-actions{width:100%!important;justify-content:flex-end!important}
-#helpOpen{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;width:auto!important;height:auto!important;white-space:nowrap}
-body.game-session .topbar{display:none!important}
-.wheel-center{display:none!important}
-.btn-row .tool-btn,.wheel-area .btn-row button{font-size:16px!important;padding:10px 14px!important}
-.game-actions>span,.game-actions .small-note{display:none!important}
+@media(min-width:651px){.found-bar{display:none!important}}
 </style>
 
 
