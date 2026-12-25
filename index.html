@@ -1463,7 +1463,7 @@ function eventsForYear(year,region='de'){
   add(dateOffset(firstAdvent,14),'3. Advent','Die Weihnachtszeit rückt näher.','candle','advent-3','Brauchtum','Einen schönen dritten Advent!',['candle','star','tree']);
   add(dateOffset(firstAdvent,21),'4. Advent','Der vierte Advent ist da.','candle','advent-4','Brauchtum','Einen schönen vierten Advent!',['candle','tree','sparkle']);
   fixed(10,3,'Tag der Deutschen Einheit','Ein bundesweiter Feiertag im Herbst.','flag','german-unity','Bundesweit','Einen schönen Feiertag!',['flag','star','sparkle']);
-  fixed(12,25,'Karins Geburtstag · 1. Weihnachtstag','Heute ist Karins Geburtstag – und zugleich der erste Weihnachtstag.','gift','birthday','Persönlicher Tag · Feiertag','Alles Gute zum Geburtstag, Karin!',['gift','flower','sparkle']);
+  fixed(12,25,'Oma Karins Geburtstag · 1. Weihnachtstag','Heute hat Oma Karin Geburtstag – und zugleich ist der erste Weihnachtstag.','gift','birthday','Persönlicher Tag · Feiertag','Alles Gute zum Geburtstag, liebe Oma Karin!',['gift','flower','sparkle']);
   fixed(12,26,'2. Weihnachtstag','Frohe Weihnachtszeit – genieße die ruhigen Tage.','tree','christmas-season','Gesetzlicher Feiertag','Frohe Weihnachtszeit!',['tree','snowflake','sparkle']);
  }else{
   // Spain: public holidays for Comunitat Valenciana, based on the recurring calendar pattern.
@@ -1479,7 +1479,7 @@ function eventsForYear(year,region='de'){
   fixed(11,1,'Todos los Santos · Allerheiligen','Gesetzlicher Feiertag in Spanien.','candle','all-saints','Landesweit','Einen ruhigen Feiertag.',['candle','leaf','sparkle']);
   fixed(12,6,'Día de la Constitución','Spanischer Verfassungstag.','book','constitution-day','Landesweit','Einen schönen Feiertag!',['book','star','sparkle']);
   fixed(12,8,'Inmaculada Concepción','Gesetzlicher Feiertag in Spanien.','flower','immaculate-conception','Landesweit','Einen schönen Feiertag!',['flower','sparkle','snowflake']);
-  fixed(12,25,'Karins Geburtstag · Navidad','Karins Geburtstag und Weihnachten.','gift','birthday','Persönlicher Tag · Feiertag','Alles Gute zum Geburtstag, Karin!',['gift','flower','sparkle']);
+  fixed(12,25,'Oma Karins Geburtstag · Navidad','Oma Karins Geburtstag und Weihnachten.','gift','birthday','Persönlicher Tag · Feiertag','Alles Gute zum Geburtstag, liebe Oma Karin!',['gift','flower','sparkle']);
   fixed(12,26,'Frohe Weihnachtszeit','Ein gemütlicher Tag in der Weihnachtszeit.','tree','christmas-season','Weihnachtszeit','Frohe Weihnachtszeit!',['tree','snowflake','sparkle']);
  }
  // Seasonal and year-end observances common to both calendars.
@@ -1525,7 +1525,7 @@ function seasonInfoForDate(date=new Date()){
  }
  // Keep the requested birthday and Christmas period distinct from one another.
  if(month===12&&day>=26&&day<=30)return{season,kind:'christmas-season',tag:'WINTER · ZWISCHEN DEN JAHREN',greeting:'Frohe Weihnachtszeit',message:'Genieße die ruhigen Tage zwischen Weihnachten und dem Jahreswechsel.',icons:['tree','snowflake','sparkle']};
- if(month===12&&day===25)return{season,kind:'birthday',tag:'WINTER · KARINS GEBURTSTAG',greeting:'Alles Gute zum Geburtstag, Karin!',message:'Liebe Oma, heute ist dein Tag. Wir wünschen dir Freude, Glück und viele schöne Momente!',icons:['gift','flower','sparkle']};
+ if(month===12&&day===25)return{season,kind:'birthday',tag:'WINTER · OMA KARINS GEBURTSTAG',greeting:'Alles Gute zum Geburtstag, liebe Oma Karin!',message:'Liebe Oma Karin, heute ist dein Tag. Wir wünschen dir Freude, Glück und viele schöne Momente!',icons:['gift','flower','sparkle']};
  return {season,kind:'season',...defaults[season]};
 }
 let eventTimelineExpanded=false;
