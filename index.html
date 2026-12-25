@@ -982,7 +982,7 @@ h2{color:#2c414b}.page-head{margin:0 0 27px}.page-head h1{font-size:clamp(31px,3
     <p class="welcome-dedication">Dieses kleine Denk- und Rätselbuch ist Karin gewidmet.</p>
 
     <div class="onboarding-step">
-      <label class="field-label" for="welcomeName">Wie dürfen wir dich nennen?</label>
+      <label class="field-label" for="welcomeName">Dein Name</label>
       <input class="profile-input" id="welcomeName" maxlength="18" autocomplete="nickname" value="" placeholder="Name oder Spitzname">
     </div>
 
@@ -1015,7 +1015,7 @@ h2{color:#2c414b}.page-head{margin:0 0 27px}.page-head h1{font-size:clamp(31px,3
       </div>
     </details>
 
-    <button class="primary-btn" id="createProfile">Profil erstellen und starten</button>
+    <button class="primary-btn" id="createProfile">Los geht’s</button>
     <p class="fineprint">Dein Profil und dein Fortschritt bleiben auf diesem Gerät gespeichert.</p>
   </div>
 </div>
@@ -1087,7 +1087,7 @@ h2{color:#2c414b}.page-head{margin:0 0 27px}.page-head h1{font-size:clamp(31px,3
  </section>
  <div class="game-grid all" id="allGames"></div></section>
     <section class="view" id="gameView"><div class="game-shell"><div class="game-top"><button class="back-btn" id="quitGame"><svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg> Zurück</button><div class="game-meta"><span id="roundLabel">Rätsel</span><span class="score-badge" id="liveScore">0 Punkte</span><span class="score-badge" id="liveTimer">00:00</span></div></div><div class="game-progress"><span id="gameProgress"></span></div><div class="game-panel" id="gamePanel" aria-live="polite"></div></div></section>
-    <section class="view" id="resultView"><div class="result-card"><div class="result-mark"><svg class="ui-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></div><p class="eyebrow">GUT GEMACHT</p><h2 id="resultTitle">Rätsel gelöst</h2><p id="resultText">Du hast dir Zeit genommen und das Rätsel abgeschlossen.</p><div class="result-score" id="resultScore">0 Punkte</div><div class="result-reward" id="resultReward">+10 Münzen verdient</div><div class="result-stats"><div><strong id="resultCorrect">0</strong><span>Gefunden</span></div><div><strong id="resultMoves">0</strong><span>Züge</span></div><div><strong id="resultCoins">0</strong><span>Münzen</span></div></div><div class="result-actions"><button class="primary-btn" id="playAgain">Noch einmal spielen</button><button class="secondary-btn" id="toHome">Zur Übersicht</button></div></div></section>
+    <section class="view" id="resultView"><div class="result-card"><div class="result-mark"><svg class="ui-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></div><p class="eyebrow">GUT GEMACHT</p><h2 id="resultTitle">Rätsel gelöst</h2><p id="resultText">Du hast dir Zeit genommen und das Rätsel abgeschlossen.</p><div class="result-score" id="resultScore">0 Punkte</div><div class="result-reward" id="resultReward">+10 Münzen verdient</div><div class="result-stats"><div><strong id="resultCorrect">0</strong><span>Gefunden</span></div><div><strong id="resultMoves">0</strong><span>Züge</span></div><div><strong id="resultCoins">0</strong><span>Münzen</span></div></div><div class="result-actions"><button class="primary-btn" id="playAgain">Noch einmal spielen</button><button class="secondary-btn" id="toHome">Zu den Spielen</button></div></div></section>
     <section class="view" id="shopView"><div class="page-head"><p class="eyebrow">DEIN KLEINER SPIELELADEN</p><h1>Minispiele</h1><p class="lead">Mit deinen Lernmünzen kannst du eine Runde in einem Zusatzspiel starten. Die Münzen sind nur Spielwährung – es gibt keine Käufe mit echtem Geld.</p></div><div class="coin-chip" style="display:inline-flex;margin-bottom:17px"><span class="coin">K</span><span><b id="shopCoins">0</b> Münzen verfügbar</span></div><div class="shop-grid" id="shopGrid"></div></section>
     <section class="view" id="progressView"><div class="page-head"><p class="eyebrow">DEINE ENTWICKLUNG</p><h1>Fortschritt</h1><p class="lead">Jedes gelöste Rätsel wird hier festgehalten. Dein Tagesziel erneuert sich jeden Tag.</p></div><div class="overview-grid"><div class="goal-card"><div class="ring-wrap"><svg viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="46"></circle><circle class="ring-progress" id="progressRing" cx="50" cy="50" r="46"></circle></svg><div class="ring-label"><div class="ring-number" id="progressRingNumber">0/3</div><div class="ring-unit">HEUTE</div></div></div><div class="goal-copy"><h3 id="progressGoalTitle">Dein tägliches Ziel</h3><p id="progressGoalText">Du bist auf deinem Weg.</p><div class="goal-mini" id="progressGoalSub">Weiter so.</div></div></div><div class="stats-mini"><div class="stat-card"><div class="stat-label">Spiele insgesamt</div><div class="stat-value" id="progressSessions">0</div></div><div class="stat-card"><div class="stat-label">Gesamtpunkte</div><div class="stat-value" id="progressPoints">0</div></div><div class="stat-card"><div class="stat-label">Verdiente Münzen</div><div class="stat-value" id="progressEarned">0</div></div><div class="stat-card"><div class="stat-label">Minispiel-Runden</div><div class="stat-value" id="progressUnlocks">0</div></div></div></div><section class="achievement-section" aria-labelledby="achievementTitle"><div class="section-head achievement-heading"><div><h2 id="achievementTitle">Deine Erfolge</h2><p>Kleine Meilensteine, die du dir erspielt hast.</p></div><span class="achievement-summary" id="achievementSummary">0 von 8</span></div><div class="achievement-grid" id="achievementGrid"></div></section>
  <div class="section-head"><div><h2>Zuletzt gespielt</h2><p>Deine letzten Rätsel im Überblick.</p></div></div><div class="history-list" id="historyList"></div></section>
@@ -1095,15 +1095,8 @@ h2{color:#2c414b}.page-head{margin:0 0 27px}.page-head h1{font-size:clamp(31px,3
   </main>
 </div>
 <div class="help-backdrop hidden" id="helpDialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
-  <div class="help-sheet"><button class="help-close" id="helpClose" aria-label="Hilfe schließen">×</button><p class="eyebrow">KURZE ORIENTIERUNG</p><h2 id="helpTitle">Willkommen bei Gehirntraining Karin</h2><p class="help-intro">Hier findest du alles, was du brauchst – ganz in deinem Tempo.</p>
-    <div class="help-list">
-      <div><span class="help-symbol">⌂</span><section><strong>Übersicht</strong><p>Dein Tagesziel, deine Punkte und ein schneller Einstieg in deine Rätsel.</p></section></div>
-      <div><span class="help-symbol">▦</span><section><strong>Spiele</strong><p>Alle Denkaufgaben: Wortkreis, Wortsuche, Memory, Wortpaare und Sudoku.</p></section></div>
-      <div><span class="help-symbol">◇</span><section><strong>Minispiele</strong><p>Kleine kreative Pausen wie Blasen-Arcade, Gartenwelt und Farbstudio.</p></section></div>
-      <div><span class="help-symbol">▥</span><section><strong>Fortschritt</strong><p>Hier siehst du abgeschlossene Rätsel, Punkte und deine letzten Aktivitäten.</p></section></div>
-      <div><span class="help-symbol">◉</span><section><strong>Profil</strong><p>Hier änderst du deinen Namen, dein Tagesziel und dein Profilbild.</p></section></div>
-    </div>
-    <div class="help-footer"><button class="secondary-btn" id="helpDone">Alles klar</button><button class="primary-btn" id="helpTour">Website Schritt für Schritt zeigen</button></div>
+  <div class="help-sheet"><button class="help-close" id="helpClose" aria-label="Hilfe schließen">×</button><h2 id="helpTitle">Hilfe</h2><div class="help-list"><div><span class="help-symbol">1</span><section><strong>Spiel aussuchen</strong><p>Tippe auf ein Spiel. Dann geht es sofort los.</p></section></div><div><span class="help-symbol">2</span><section><strong>Kurz lesen</strong><p>Oben steht in einem Satz, was zu tun ist.</p></section></div><div><span class="help-symbol">3</span><section><strong>Zurück</strong><p>Mit „Zurück“ oben links kommst du wieder zu den Spielen.</p></section></div></div>
+    <div class="help-footer"><button class="primary-btn" id="helpDone">Alles klar</button><button class="secondary-btn" id="helpTour">Kurze Tour ansehen</button></div>
   </div>
 </div>
 <div class="tour-toast hidden" id="tourToast" role="status" aria-live="polite"><div class="tour-progress-track"><span id="tourProgressFill"></span></div><div class="tour-copy"><span class="tour-count" id="tourCount">1 / 14</span><strong id="tourHeading">Willkommen</strong><p id="tourDescription"></p></div><div class="tour-controls"><button class="secondary-btn" id="tourExit">Tour beenden</button><div class="tour-step-controls"><button class="secondary-btn" id="tourPrev" disabled>Zurück</button><button class="primary-btn" id="tourNext">Weiter</button></div></div></div>
@@ -1237,7 +1230,7 @@ function cardMarkup(type){const info=gameInfo[type],played=Number(data.wins[type
 let selectedGameCategory='all';
 function gameMatchesCategory(type,category){const groups={wordcircle:'words',wordsearch:'words',wordpairs:'words',memory:'memory',sudoku:'logic',blockblast:'logic'};return category==='all'||groups[type]===category;}
 function renderAllGames(){const allOrder=['wordcircle','wordsearch','memory','wordpairs','sudoku','blockblast'];const query=($('#gameSearch')?.value||'').trim().toLocaleLowerCase('de-DE');const filtered=allOrder.filter(type=>{const info=gameInfo[type];return gameMatchesCategory(type,selectedGameCategory)&&`${info.title} ${info.desc} ${info.tag}`.toLocaleLowerCase('de-DE').includes(query);});const root=$('#allGames');root.innerHTML=filtered.length?filtered.map(cardMarkup).join(''):'<div class="game-empty-state"><strong>Kein passendes Spiel gefunden.</strong><span>Ändere den Suchbegriff oder wähle eine andere Kategorie.</span></div>';$('#gameFilterStatus').textContent=`${filtered.length} ${filtered.length===1?'Spiel':'Spiele'} gefunden`;bindLaunchCards(root);}
-function renderGameCards(){const homeOrder=['wordcircle','memory','wordsearch'];$('#homeGames').innerHTML=homeOrder.map(cardMarkup).join('');renderAllGames();renderLearningPath();bindLaunchCards($('#homeGames'));}
+function renderGameCards(){const homeOrder=['wordcircle','wordsearch','memory','wordpairs','sudoku','blockblast'];$('#homeGames').innerHTML=homeOrder.map(cardMarkup).join('');renderAllGames();renderLearningPath();bindLaunchCards($('#homeGames'));}
 function renderLearningPath(){const steps=[['wordcircle','word','Buchstaben'],['wordsearch','search','Wortsuche'],['memory','memory','Memory'],['wordpairs','link','Paare'],['sudoku','sudoku','Sudoku'],['blockblast','grid','Block Blast']];const el=$('#learningPath');if(!el)return;el.innerHTML=steps.map(([type,symbol,name],i)=>{const done=(Number(data.wins[type])||0)>0;const current=!done&&steps.slice(0,i).every(([t])=>(Number(data.wins[t])||0)>0);return `<button class="path-step ${done?'completed':current?'current':''}" data-path-game="${type}"><span class="path-node">${done?icon('check',22):icon(symbol,22)}</span><span>${name}</span></button>`;}).join('');$$('[data-path-game]').forEach(b=>b.addEventListener('click',()=>startGame(b.dataset.pathGame)));}
 function bindLaunchCards(root=document){root.querySelectorAll('[data-launch]').forEach(el=>{const launch=()=>startGame(el.dataset.launch);el.addEventListener('click',launch);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();launch();}});});}
 $('#gameSearch')?.addEventListener('input',renderAllGames);$$('[data-game-filter]').forEach(button=>button.addEventListener('click',()=>{selectedGameCategory=button.dataset.gameFilter;$$('[data-game-filter]').forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});renderAllGames();}));
@@ -1334,7 +1327,7 @@ function renderAchievements(){const root=$('#achievementGrid');if(!root)return;c
 function renderProgress(){ensureDay();const goal=profileGoal(),done=data.todayDone,pct=Math.min(1,done/goal),left=Math.max(0,goal-done);$('#progressRingNumber').textContent=`${done}/${goal}`;ring($('#progressRing'),pct);$('#progressGoalTitle').textContent=done>=goal?'Tagesziel erreicht':'Dein tägliches Lernziel';$('#progressGoalText').textContent=done>=goal?'Heute hast du dein persönliches Ziel geschafft.':`Noch ${left} ${left===1?'Rätsel':'Rätsel'}, dann ist dein Tagesziel erreicht.`;$('#progressGoalSub').textContent=done>=goal?'Sehr gut – morgen wartet ein neues Ziel.':'Mit jedem gelösten Rätsel kommst du näher.';$('#progressSessions').textContent=data.sessions;$('#progressPoints').textContent=data.points;$('#progressEarned').textContent=data.totalCoinsEarned;$('#progressUnlocks').textContent=Number(data.miniRounds)||0;renderAchievements();const hist=$('#historyList');if(!data.history.length){hist.innerHTML='<div class="empty-state">Hier erscheinen deine abgeschlossenen Rätsel. Dein erster Eintrag ist nur ein Spiel entfernt.</div>';return;}hist.innerHTML=data.history.slice(0,15).map(h=>`<div class="history-row"><strong>${$esc(h.name)}</strong><span>${h.points} Punkte · ${fmtTime(h.elapsed||0)} · ${new Date(h.date).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit'})}</span></div>`).join('');}
 function launchApp(){if(!data.profile){$('#welcomeName').value='';$('#onboarding').classList.remove('hidden');$('#app').classList.add('hidden');return;}$('#onboarding').classList.add('hidden');$('#app').classList.remove('hidden');renderGameCards();updateOverview();}
 function readPhoto(file,done){if(!file){done('');return;}if(!file.type.startsWith('image/')){toast('Bitte wähle eine Bilddatei.');return;}const reader=new FileReader();reader.onload=()=>{const img=new Image();img.onload=()=>{const scale=Math.min(1,320/Math.max(img.width,img.height)),canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(img.width*scale));canvas.height=Math.max(1,Math.round(img.height*scale));canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);done(canvas.toDataURL('image/jpeg',.78));};img.onerror=()=>done(reader.result);img.src=reader.result;};reader.readAsDataURL(file);}
-$('#createProfile').addEventListener('click',()=>{const name=$('#welcomeName').value.trim();if(!name){$('#welcomeName').focus();toast('Trag bitte einen Namen oder Spitznamen ein.');return;}const goal=Number($('input[name="welcomeGoal"]:checked')?.value||3),avatar=$('[data-welcome-avatar].chosen')?.dataset.welcomeAvatar||'leaf',theme=$('[data-welcome-theme].chosen')?.dataset.welcomeTheme||'green';readPhoto($('#welcomePhoto').files[0],photo=>{data.profile={name,goal,avatar,theme,photo:photo||''};safeSave();launchApp();toast(`Willkommen bei Gehirntraining Karin, ${name}!`);});});
+$('#createProfile').addEventListener('click',()=>{const name=$('#welcomeName').value.trim()||'Oma Karin';const goal=Number($('input[name="welcomeGoal"]:checked')?.value||3),avatar=$('[data-welcome-avatar].chosen')?.dataset.welcomeAvatar||'leaf',theme=$('[data-welcome-theme].chosen')?.dataset.welcomeTheme||'green';readPhoto($('#welcomePhoto').files[0],photo=>{data.profile={name,goal,avatar,theme,photo:photo||''};safeSave();launchApp();toast(`Willkommen bei Gehirntraining Karin, ${name}!`);});});
 $$('[data-welcome-avatar]').forEach(b=>b.addEventListener('click',()=>{$$('[data-welcome-avatar]').forEach(x=>x.classList.remove('chosen'));b.classList.add('chosen');}));$$('[data-welcome-theme]').forEach(b=>b.addEventListener('click',()=>{$$('[data-welcome-theme]').forEach(x=>x.classList.remove('chosen'));b.classList.add('chosen');}));
 $('#profilePhoto').addEventListener('change',e=>readPhoto(e.target.files[0],photo=>{if(photo){data.profile.photo=photo;safeSave();$('#topAvatar').innerHTML=avatarMark();toast('Profilbild aktualisiert.');}}));
 $$('[data-avatar]').forEach(b=>b.addEventListener('click',()=>{$$('[data-avatar]').forEach(x=>x.classList.remove('chosen'));b.classList.add('chosen');}));$$('[data-theme]').forEach(b=>b.addEventListener('click',()=>{$$('[data-theme]').forEach(x=>x.classList.remove('chosen'));b.classList.add('chosen');}));
@@ -1349,20 +1342,9 @@ function closeHelp(){helpDialog.classList.add('hidden');$('#helpOpen').focus();}
 $('#helpOpen').addEventListener('click',openHelp);$('#helpClose').addEventListener('click',closeHelp);$('#helpDone').addEventListener('click',closeHelp);
 helpDialog.addEventListener('click',e=>{if(e.target===helpDialog)closeHelp();});
 const tourSteps=[
- {view:'home',target:'.topbar',title:'1 · Die obere Leiste',text:'Hier findest du die Hilfe, deine Münzen und den direkten Zugang zu deinem Profil. Die Hilfe bleibt jederzeit erreichbar.'},
- {view:'home',target:'.sidebar .nav',title:'2 · Die Navigation',text:'Mit diesen fünf Bereichen wechselst du durch die Website: Übersicht, Spiele, Minispiele, Fortschritt und Profil. Auf dem Handy sitzt dieselbe Navigation unten am Bildschirm.'},
- {view:'home',target:'#homeView .hero',title:'3 · Deine Startseite',text:'Hier beginnt dein Denk- und Rätselbuch. Der saisonale Gruß verändert sich passend zur Jahreszeit und zu besonderen Tagen.'},
- {view:'home',target:'#homeView .overview-grid',title:'4 · Tagesziel und Überblick',text:'Der Ring zeigt, wie viele Rätsel du heute schon gelöst hast. Daneben siehst du deine wichtigsten Werte. Das Tagesziel kannst du im Profil ändern.'},
- {view:'home',target:'#homeView .learning-path',title:'5 · Dein Lernpfad',text:'Die fünf Stationen zeigen dir die klassischen Denkspiele. Erledigte Spiele werden markiert. Du kannst eine Station direkt antippen.'},
- {view:'home',target:'#homeGames',title:'6 · Deine schnellen Einstiege',text:'Auf der Startseite liegen drei ausgewählte Spiele für den schnellen Start. Über „Alle Spiele“ findest du die vollständige Sammlung.'},
- {view:'games',target:'#gamesView .page-head',title:'7 · Alle Spiele',text:'Hier beginnt die vollständige Rätselsammlung. Du kannst jederzeit ein anderes Spiel auswählen – dein Fortschritt bleibt gespeichert.'},
- {view:'games',target:'#allGames',title:'8 · Ein Spiel auswählen',text:'Jede Karte erklärt kurz, worum es geht. Tippe auf eine Karte, um das Spiel zu starten. Im Spiel helfen dir Hinweise und Rückmeldungen.'},
- {view:'shop',target:'#shopView .page-head',title:'9 · Die Minispiele',text:'Die Minispiele sind zusätzliche kreative Pausen. Sie sind getrennt von den klassischen Rätseln und werden mit Spielmünzen freigeschaltet.'},
- {view:'shop',target:'#shopGrid',title:'10 · Vier kreative Welten',text:'Hier findest du Blasen-Arcade, Gartenwelt, Farbstudio und die 3D-Miniwelt. Nach dem Freischalten kannst du ein Minispiel beliebig oft starten.'},
- {view:'progress',target:'#progressView .overview-grid',title:'11 · Deine Entwicklung',text:'Hier siehst du deine Tagesziele, gespielten Runden, Punkte und verdienten Münzen. Die Werte aktualisieren sich automatisch.'},
- {view:'progress',target:'#historyList',title:'12 · Deine letzten Rätsel',text:'In dieser Liste erscheinen deine zuletzt abgeschlossenen Rätsel mit Punkten und Spieldauer. Wenn du noch nichts gespielt hast, wird hier ein Hinweis angezeigt.'},
- {view:'profile',target:'#profileView .page-head',title:'13 · Dein Profil',text:'Hier kannst du deinen Namen, dein Profilbild, das Farbschema und dein tägliches Lernziel verwalten.'},
- {view:'profile',target:'#profileView .profile-form',title:'14 · Alles anpassen',text:'Wähle ein Ziel von 3, 5 oder 8 Rätseln. Du kannst auch ein eigenes Profilbild nutzen. Vergiss nicht, Änderungen zu speichern.'}
+ {view:'home',target:'#homeGames',title:'1 · Deine Spiele',text:'Hier sind alle Spiele. Tippe einfach auf ein Spiel, dann geht es sofort los.'},
+ {view:'home',target:'#helpOpen',title:'2 · Hilfe',text:'Wenn du nicht weiterweißt: Tippe oben auf „Hilfe“. Dort kannst du diese Tour jederzeit wiederholen.'},
+ {view:'home',target:'#homeGames',title:'3 · Fertig',text:'Im Spiel steht oben links „Zurück“. Damit kommst du immer wieder hierher. Viel Freude!'}
 ];let tourIndex=0,tourTimer=null,tourToken=0;
 function clearTourHighlight(){$$('.tour-highlight').forEach(el=>el.classList.remove('tour-highlight'));}
 function showTourStep(){
@@ -1568,7 +1550,7 @@ $('#eventExpandToggle').addEventListener('click',()=>{eventTimelineExpanded=!eve
 // WORD CIRCLE – tap-first control: choose letters in sequence, then check.
 function renderWordCircle(){
  const g=game,selected=g.selection.map(i=>g.letters.find(x=>x.index===i)?.letter||'').join('');
- $('#gamePanel').innerHTML=`<div class="game-kicker">LERNPFAD · RUNDE ${game.levelIndex+1} VON ${wordLevels.length} · ${g.level.theme.toUpperCase()}</div><h2>${g.level.name}</h2><p class="game-instruction">Bilde Wörter aus diesen Buchstaben: Tippe sie nacheinander an – oder ziehe mit dem Finger von Buchstabe zu Buchstabe. Das längste Wort ist das Hauptwort.</p><div class="coach-line">${icon("sparkle",14)} ${encouragement()}</div><div class="word-layout"><div class="word-board"><div class="board-label">Gesuchte Wörter · ${g.found.length} von ${g.words.length}</div><div class="clue-list">${g.wordClues.map(item=>{const done=g.found.includes(item.word);return `<div class="clue-row ${done?'clue-done':''}"><span class="clue-count">${item.word.length}</span><span class="clue-text">${done?`<b>${item.word}</b> · `:""}${item.clue}</span><span class="clue-state">${done?'✓':'○'}</span></div>`;}).join('')}</div><div class="small-note" style="margin-top:13px">Finde alle Wörter aus dem Buchstabenrad. Jedes Wort wird beim Loslassen geprüft.</div></div><div class="wheel-area"><div class="found-bar" id="foundBar" aria-label="Deine gefundenen Wörter">${g.wordClues.map(item=>g.found.includes(item.word)?`<span class="found-chip done">✓ ${item.word}</span>`:`<span class="found-chip">${Array(item.word.length).fill("＿").join(" ")}</span>`).join("")}</div><div class="current-word" id="currentWord">${selected||'— — —'}</div><div class="letter-wheel" id="letterWheel"><svg class="wheel-lines" id="wheelLines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline id="wheelPath" points=""/><line id="wheelLiveLine" x1="0" y1="0" x2="0" y2="0"/></svg><div class="wheel-center">WORT<br>FINDEN</div>${g.letters.map(x=>{const a=2*Math.PI*x.index/g.letters.length-Math.PI/2,px=50+39*Math.cos(a),py=50+42*Math.sin(a);return `<button type="button" class="letter-btn ${g.selection.includes(x.index)?'selected':''}" data-letter="${x.index}" style="left:${px}%;top:${py}%" aria-label="Buchstabe ${x.letter}" aria-pressed="${g.selection.includes(x.index)}">${x.letter}</button>`;}).join('')}</div><div class="btn-row"><button class="tool-btn" id="clearLetters">Zurücksetzen</button><button class="tool-btn" id="shuffleLetters">Mischen</button><button class="tool-btn" id="hintWord">Tipp</button></div></div></div><div class="feedback" id="feedback"></div><div class="game-actions"><span class="small-note">Beim Ziehen wird das Wort automatisch geprüft. Beim Antippen: auf „Auswahl prüfen“ drücken.</span><button class="tool-btn" id="submitWord">Auswahl prüfen</button>${(g.mainFound||g.found.length>=Math.ceil(g.words.length/2))?`<button class="tool-btn next-topic-btn" id="nextTopic" type="button">Weiter zum nächsten Thema →</button>`:""}</div>`;
+ $('#gamePanel').innerHTML=`<div class="game-kicker">LERNPFAD · RUNDE ${game.levelIndex+1} VON ${wordLevels.length} · ${g.level.theme.toUpperCase()}</div><h2>${g.level.name}</h2><p class="game-instruction">Bilde Wörter aus diesen Buchstaben: Tippe sie nacheinander an – oder ziehe mit dem Finger von Buchstabe zu Buchstabe. Das längste Wort ist das Hauptwort.</p><div class="coach-line">${icon("sparkle",14)} ${encouragement()}</div><div class="word-layout"><div class="word-board"><div class="board-label">Gesuchte Wörter · ${g.found.length} von ${g.words.length}</div><div class="clue-list">${g.wordClues.map(item=>{const done=g.found.includes(item.word);return `<div class="clue-row ${done?'clue-done':''}"><span class="clue-count">${item.word.length}</span><span class="clue-text">${done?`<b>${item.word}</b> · `:""}${item.clue}</span><span class="clue-state">${done?'✓':'○'}</span></div>`;}).join('')}</div><div class="small-note" style="margin-top:13px">Finde alle Wörter aus dem Buchstabenrad. Jedes Wort wird beim Loslassen geprüft.</div></div><div class="wheel-area"><div class="found-bar" id="foundBar" aria-label="Deine gefundenen Wörter">${g.wordClues.map(item=>g.found.includes(item.word)?`<span class="found-chip done">✓ ${item.word}</span>`:`<span class="found-chip">${Array(item.word.length).fill("＿").join(" ")}</span>`).join("")}</div><div class="current-word" id="currentWord">${selected||'— — —'}</div><div class="letter-wheel" id="letterWheel"><svg class="wheel-lines" id="wheelLines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline id="wheelPath" points=""/><line id="wheelLiveLine" x1="0" y1="0" x2="0" y2="0"/></svg><div class="wheel-center">WORT<br>FINDEN</div>${g.letters.map(x=>{const a=2*Math.PI*x.index/g.letters.length-Math.PI/2,px=50+39*Math.cos(a),py=50+42*Math.sin(a);return `<button type="button" class="letter-btn ${g.selection.includes(x.index)?'selected':''}" data-letter="${x.index}" style="left:${px}%;top:${py}%" aria-label="Buchstabe ${x.letter}" aria-pressed="${g.selection.includes(x.index)}">${x.letter}</button>`;}).join('')}</div><div class="btn-row"><button class="tool-btn" id="clearLetters">Zurücksetzen</button><button class="tool-btn" id="shuffleLetters">Mischen</button><button class="tool-btn" id="hintWord">Tipp</button></div></div></div><div class="feedback" id="feedback"></div><div class="game-actions"><span class="small-note">Beim Ziehen wird das Wort automatisch geprüft. Beim Antippen: auf „Auswahl prüfen“ drücken.</span><button class="tool-btn" id="submitWord">Auswahl prüfen</button>${(g.mainFound||g.found.length>=Math.ceil(g.words.length/2))?`<button class="tool-btn next-topic-btn" id="nextTopic" type="button">Weiter →</button>`:""}</div>`;
  const wheel=$('#letterWheel');
  function updateSelection(){
   const word=g.selection.map(k=>g.letters.find(x=>x.index===k)?.letter||'').join('');
@@ -1620,7 +1602,7 @@ function renderWordCircle(){
  const nextTopicBtn=$('#nextTopic');if(nextTopicBtn)nextTopicBtn.addEventListener('click',()=>{data.wordCircleIndex=(g.levelIndex+1)%wordLevels.length;finishGame();});
  updateSelection();
 }
-function submitCircleWord(){const g=game;if(!g||g.type!=='wordcircle'||!g.selection.length)return;const formed=g.selection.map(i=>g.letters.find(x=>x.index===i)?.letter||'').join('');g.moves++;if(g.words.includes(formed)&&!g.found.includes(formed)){g.found.push(formed);if(formed===g.level.word)g.mainFound=true;g.correct=g.found.length;g.points+=10+formed.length*2;g.selection=[];if(g.found.length===g.words.length){data.wordCircleIndex=(g.levelIndex+1)%wordLevels.length;finishGame();return;}renderWordCircle();feedback(formed===g.level.word?`Sehr gut, das Hauptwort „${formed}“ ist gefunden! Suche weitere Wörter – oder tippe unten auf „Weiter zum nächsten Thema“.`:`Gefunden: ${formed}. Noch ${g.words.length-g.found.length} Wörter offen.`,true);updateGameHeader();}else{g.selection=[];renderWordCircle();feedback(g.found.includes(formed)?'Dieses Wort hast du schon gefunden.':'Dieses Wort gehört noch nicht zur Wortliste. Versuch eine andere Buchstabenfolge.',false);}}
+function submitCircleWord(){const g=game;if(!g||g.type!=='wordcircle'||!g.selection.length)return;const formed=g.selection.map(i=>g.letters.find(x=>x.index===i)?.letter||'').join('');g.moves++;if(g.words.includes(formed)&&!g.found.includes(formed)){g.found.push(formed);if(formed===g.level.word)g.mainFound=true;g.correct=g.found.length;g.points+=10+formed.length*2;g.selection=[];if(g.found.length===g.words.length){data.wordCircleIndex=(g.levelIndex+1)%wordLevels.length;finishGame();return;}renderWordCircle();feedback(formed===g.level.word?`Sehr gut: ${formed}! Du kannst weitersuchen oder unten „Weiter“ drücken.`:`Gefunden: ${formed}. Noch ${g.words.length-g.found.length} Wörter offen.`,true);updateGameHeader();}else{g.selection=[];renderWordCircle();feedback(g.found.includes(formed)?'Dieses Wort hast du schon gefunden.':'Dieses Wort gehört noch nicht zur Wortliste. Versuch eine andere Buchstabenfolge.',false);}}
 // WORD SEARCH – sizes rise from 6x6 to 8x8 and then 10x10.
 function initWordSearch(){const count=Number(data.wins.wordsearch)||0;const stage=count<2?0:count<5?1:2;const size=10;const banks=[['BLUME','KATZE','APFEL','KREIS','HAUS'],['GARTEN','FENSTER','KERZE','VOGEL','WOLKE'],['REGENBOGEN','KIRSCHE','SCHNECKE','GEBIRGE','SONNE']];const words=banks[stage];let placed=null;for(let attempt=0;attempt<80&&!placed;attempt++){const grid=Array.from({length:size},()=>Array(size).fill(''));const placements=[];let okay=true;for(const word of words){let success=false;for(let tr=0;tr<700&&!success;tr++){const dirs=shuffle([[0,1],[1,0],[1,1],[1,-1],[0,-1],[-1,0],[-1,-1],[-1,1]]);for(const [dr,dc] of dirs){const r=Math.floor(Math.random()*size),c=Math.floor(Math.random()*size),er=r+dr*(word.length-1),ec=c+dc*(word.length-1);if(er<0||er>=size||ec<0||ec>=size)continue;let valid=true;for(let j=0;j<word.length;j++){const v=grid[r+dr*j][c+dc*j];if(v&&v!==word[j]){valid=false;break;}}if(!valid)continue;const cells=[];for(let j=0;j<word.length;j++){const rr=r+dr*j,cc=c+dc*j;grid[rr][cc]=word[j];cells.push([rr,cc]);}placements.push({word,cells});success=true;break;}}if(!success){okay=false;break;}}if(okay)placed={grid,placements};}if(!placed){ // deterministic horizontal fallback, always within the board
  const grid=Array.from({length:size},()=>Array(size).fill(''));const placements=words.map((word,i)=>{const r=i,c=0,cells=[];[...word].forEach((ch,j)=>{grid[r][j]=ch;cells.push([r,j]);});return {word,cells};});placed={grid,placements};}
@@ -1883,25 +1865,19 @@ body.bb-dragging *{cursor:grabbing!important}
 
 <script id="howto-injector">
 (function(){
- const guides={
-  'LERNPFAD':['Tippe nacheinander auf die Buchstaben im Kreis – oder ziehe mit dem Finger von Buchstabe zu Buchstabe. Beim Ziehen wird das Wort beim Loslassen automatisch geprüft.','Hast du die Buchstaben angetippt, drücke unten auf <b>„Auswahl prüfen“</b>.','Oben siehst du, welche Wörter du schon gefunden hast. Das längste Wort ist das Hauptwort.','<b>„Mischen“</b> ordnet nur die Buchstaben im Kreis neu an. Neue Buchstaben gibt es im nächsten Thema – dorthin kommst du mit <b>„Weiter zum nächsten Thema“</b>.'],
-  'WORTSUCHE':['Tippe auf den <b>ersten Buchstaben</b> eines Wortes und danach auf den <b>letzten Buchstaben</b>. Oder ziehe mit dem Finger über das ganze Wort.','Die Wörter stehen waagerecht, senkrecht oder schräg – auch rückwärts.','Gefundene Wörter werden grün markiert und in der Liste abgehakt.'],
-  'GEDÄCHTNIS':['Tippe eine Karte an, danach eine zweite. Zeigen beide dasselbe Bild, bleiben sie offen.','Zeigen sie unterschiedliche Bilder, drehen sie sich wieder um. Merke dir, wo was war.','Alle Paare gefunden = geschafft.'],
-  'WORTPAARE':['Tippe links auf einen Begriff und danach rechts auf den Begriff, der dazu passt (zum Beispiel Kerze – Docht).','Du kannst die Karte auch hinüberziehen.','Mit „Hinweis“ bekommst du Hilfe, wenn du nicht weiterkommst.'],
-  'SUDOKU':['Tippe auf ein <b>leeres weißes Feld</b>, danach unten auf eine <b>Zahl</b>.','In jeder Zeile, jeder Spalte und jedem 3×3-Block darf jede Zahl von 1 bis 9 nur <b>einmal</b> stehen.','„Tipp“ füllt ein Feld für dich aus. „Einträge prüfen“ zeigt Fehler rot an.'],
-  'BLOCK-PUZZLE':['Berühre eine Form unten, halte sie gedrückt und <b>ziehe sie auf das Spielfeld</b>. Dort lässt du los.','Ist eine ganze Reihe oder Spalte voll, verschwindet sie und du bekommst Punkte.','Die Runde endet, wenn keine Form mehr passt.']
+ const short={
+  'LERNPFAD':'Tippe die Buchstaben nacheinander an. Danach auf „Auswahl prüfen“ drücken.',
+  'WORTSUCHE':'Tippe auf den ersten und dann auf den letzten Buchstaben eines Wortes.',
+  'GEDÄCHTNIS':'Tippe zwei Karten an. Finde zwei gleiche Bilder.',
+  'WORTPAARE':'Tippe links einen Begriff an, dann rechts den passenden dazu.',
+  'SUDOKU':'Tippe ein leeres Feld an, dann unten eine Zahl.',
+  'BLOCK-PUZZLE':'Ziehe eine Form mit dem Finger auf das Feld.'
  };
  function inject(){
-  const p=document.getElementById('gamePanel'); if(!p||p.querySelector('.howto'))return;
+  const p=document.getElementById('gamePanel'); if(!p)return;
   const k=p.querySelector('.game-kicker'); if(!k)return;
-  const key=Object.keys(guides).find(x=>k.textContent.trim().toUpperCase().startsWith(x)); if(!key)return;
-  const ins=p.querySelector('.game-instruction'); if(!ins)return;
-  let seen=0;try{seen=Number(localStorage.getItem('howtoSeen:'+key))||0;}catch(_){}
-  const box=document.createElement('details'); box.className='howto'; if(seen<3)box.open=true;
-  box.innerHTML='<summary><span class="howto-title">So geht’s – hier tippen</span></summary><ol>'+guides[key].map(t=>'<li>'+t+'</li>').join('')+'</ol>';
-  if(!window.__howtoCounted)window.__howtoCounted={};
-  if(!window.__howtoCounted[key]){window.__howtoCounted[key]=1;try{localStorage.setItem('howtoSeen:'+key,String(seen+1));}catch(_){}}
-  ins.insertAdjacentElement('afterend',box);
+  const key=Object.keys(short).find(x=>k.textContent.trim().toUpperCase().startsWith(x)); if(!key)return;
+  const ins=p.querySelector('.game-instruction'); if(ins&&ins.textContent!==short[key])ins.textContent=short[key];
  }
  const p=document.getElementById('gamePanel');
  if(p){new MutationObserver(()=>{inject();}).observe(p,{childList:true});inject();}
@@ -2009,4 +1985,54 @@ body.game-session .game-panel:has(.blockblast-wrap) .game-instruction{display:bl
 .welcome-guide .link-btn{font-size:14px!important;font-weight:800!important;color:#1d5a37!important;background:#fff;border:2px solid #7fb391;border-radius:12px;padding:10px 14px}
 .tour-toast p,.help-card p,.help-card li{color:#33423b!important;font-size:14px!important}
 </style>
+<style id="granny-mode">
+/* ===== EINFACH-MODUS: nur das Nötigste ===== */
+.sidebar,.crumb,#topStreakShortcut,#profileShortcut,.welcome-guide,.event-hub,.streak-card,.learning-path,.hero .lead,.hero .eyebrow,.hero .mascot-card,.section-head,.overview-grid,
+#gamesView .game-discovery,.game-meta,.game-progress,.game-kicker,.coach-line,.small-note,.meta,.board-label,.fineprint,.welcome-dedication,.goal-step,.optional-settings,.welcome-mark,#onboarding .eyebrow,
+.word-board,.season-art,.season-tag,.result-mark,.result-card .eyebrow,#resultText,#resultScore,#resultReward,.result-stats,#streakCelebration{display:none!important}
+body:not([data-event="birthday"]) #seasonBanner{display:none!important}
+.app{display:block!important}.main{margin:0 auto!important;max-width:720px!important;padding:14px 14px 40px!important;width:100%}
+.topbar{display:flex!important;justify-content:flex-end!important;margin-bottom:10px!important}
+.help-trigger{font-size:18px!important;padding:12px 20px!important;font-weight:800!important;background:#fff!important;border:2px solid #7fb391!important;color:#1d5a37!important;border-radius:16px!important;min-height:52px}
+.help-trigger span{width:24px!important;height:24px!important;font-size:15px!important}
+.hero{padding:6px 4px 14px!important;background:none!important;border:0!important;box-shadow:none!important}
+.hero h1{font-size:clamp(28px,7vw,40px)!important;line-height:1.15!important;margin:0!important}
+#seasonBanner{min-height:0!important;margin:0 0 14px!important;padding:16px 18px!important}
+#seasonBanner h2{font-size:clamp(20px,5.5vw,28px)!important}
+#seasonBanner p{font-size:16px!important}
+.game-grid{display:grid!important;grid-template-columns:1fr!important;gap:12px!important}
+.exercise{padding:18px!important;min-height:88px;border:2px solid #cfdcd3!important;border-radius:20px!important;background:#fff!important}
+.exercise h3{font-size:22px!important;margin:0 0 3px!important}
+.exercise p{font-size:16px!important;color:#33423b!important;margin:0!important;line-height:1.4!important}
+.exercise .arrow{display:none!important}
+.exercise-icon{width:56px!important;height:56px!important}
+.game-top{margin-bottom:10px!important}
+.back-btn{font-size:18px!important;padding:12px 20px!important;min-height:52px;font-weight:800!important;border:2px solid #7fb391!important}
+.game-panel h2{font-size:clamp(24px,6.5vw,32px)!important;margin:4px 0 8px!important}
+.game-instruction{font-size:19px!important;line-height:1.45!important;color:#26332d!important;font-weight:600;margin:0 0 14px!important}
+.howto{display:none!important}
+.tool-btn,.primary-btn,.secondary-btn{font-size:17px!important;min-height:52px!important;padding:12px 18px!important;font-weight:800!important}
+#submitWord{background:linear-gradient(135deg,#5d9a78,#3f7a5a)!important;color:#fff!important;border-color:transparent!important}
+.game-actions{justify-content:center!important;gap:10px!important;flex-wrap:wrap!important}
+.found-bar{display:flex!important;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 12px}
+.found-chip{padding:7px 12px!important;font-size:16px!important}
+.word-layout{display:block!important}
+.feedback{font-size:16px!important;line-height:1.4!important;padding:12px 14px!important}
+.number-btn{min-height:46px!important}
+.result-card{padding:28px 20px!important;text-align:center}
+#resultTitle{font-size:clamp(28px,8vw,38px)!important}
+.result-actions{display:grid!important;gap:12px!important;margin-top:18px!important}
+.welcome-card h1{font-size:clamp(28px,8vw,38px)!important}
+.welcome-card .field-label{font-size:18px!important}
+.welcome-card .profile-input{font-size:20px!important;min-height:56px}
+.welcome-card #createProfile{font-size:20px!important;min-height:60px!important}
+.coin-chip{display:none!important}
+.top-actions{width:100%!important;justify-content:flex-end!important}
+#helpOpen{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;width:auto!important;height:auto!important;white-space:nowrap}
+body.game-session .topbar{display:none!important}
+.wheel-center{display:none!important}
+.btn-row .tool-btn,.wheel-area .btn-row button{font-size:16px!important;padding:10px 14px!important}
+.game-actions>span,.game-actions .small-note{display:none!important}
+</style>
+
 
